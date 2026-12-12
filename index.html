@@ -42,7 +42,7 @@ html,body{margin:0;height:100%;background:#0F1B3D;font-family:Inter,"Segoe UI",R
   var url = APP_URL + (location.search || '');       // keeps ?role=md and ?key=... working
   document.getElementById('direct').href = url;
   // In-app browsers (WhatsApp, Instagram, Facebook, LinkedIn) often block sign-in inside frames: open directly there.
-  if (/FBAN|FBAV|Instagram|WhatsApp|Line\/|LinkedInApp|Snapchat/i.test(navigator.userAgent)) { location.replace(url); return; }
+  if (/FBAN|FBAV|Instagram|WhatsApp|Line\/|LinkedInApp|Snapchat|Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent)) { location.replace(url); return; }   // phones: open app directly (Google blocks it inside a frame on mobile)
   var f = document.getElementById('app'), w = document.getElementById('wait'), loaded = false;
   f.addEventListener('load', function(){ loaded = true; setTimeout(function(){ w.classList.add('hide'); }, 600); });
   setTimeout(function(){ if (!loaded) document.getElementById('slow').style.display = 'block'; }, 8000);
