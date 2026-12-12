@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Brightwatt Electricals · Digital Performance Dashboard</title>
+<meta name="description" content="GA4 + Google Search Console dashboard with auto-written insights, ₹ impact, role-based views and path exploration. Fictional brand, dummy data. Prepared by Joy Rahul.">
+<meta name="theme-color" content="#0F1B3D">
+<!-- Social preview (WhatsApp, LinkedIn, X). Replace joyrahul2606 with your GitHub username. -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Brightwatt Electricals · Digital Performance Dashboard">
+<meta property="og:description" content="Auto-written insights, ₹ impact, role-based views, path exploration and SEO opportunities. GA4 + Search Console. Fictional brand, dummy data.">
+<meta property="og:image" content="https://joyrahul2606.github.io/brightwatt-electricals/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://joyrahul2606.github.io/brightwatt-electricals/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://joyrahul2606.github.io/brightwatt-electricals/og.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%230F1B3D'/%3E%3Cpath d='M13.5 3 5.5 13.5h5.4L10 21l8.5-11h-5.6z' fill='%23F5B700'/%3E%3C/svg%3E">
+<style>
+html,body{margin:0;height:100%;background:#0F1B3D;font-family:Inter,"Segoe UI",Roboto,Arial,sans-serif}
+#app{position:fixed;inset:0;width:100%;height:100%;border:0;background:#F5F7FB}
+#wait{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:#0F1B3D;color:#fff;transition:opacity .3s}
+#wait.hide{opacity:0;pointer-events:none}
+.mk{width:56px;height:56px;border-radius:14px;background:#1E2B55;border:1px solid #2C3B6B;display:flex;align-items:center;justify-content:center}
+.sp{width:26px;height:26px;border:3px solid rgba(255,255,255,.2);border-top-color:#F5B700;border-radius:50%;animation:r .8s linear infinite}@keyframes r{to{transform:rotate(360deg)}}
+.t{font-weight:600;font-size:16px}.s{color:#A9B5D3;font-size:13px}
+#slow{display:none;font-size:13px;color:#CBD5E1}#slow a{color:#F5B700;font-weight:600}
+</style>
+</head>
+<body>
+<iframe id="app" title="Brightwatt Electricals dashboard" allow="clipboard-write; downloads" referrerpolicy="no-referrer-when-downgrade"></iframe>
+<div id="wait">
+  <div class="mk"><svg viewBox="0 0 24 24" width="28" height="28"><path d="M13.5 2 4.5 13.5h6.2L9.8 22l9.4-12.3h-6.3z" fill="#F5B700"/></svg></div>
+  <div class="t">Brightwatt Electricals</div><div class="s">Opening dashboard…</div><div class="sp"></div>
+  <div id="slow">Taking long? <a id="direct" href="#">Open it directly</a></div>
+</div>
+<script>
+(function(){
+  // Your Apps Script web app link (/exec). Change only if you deploy a new project.
+  var APP_URL = 'https://script.google.com/macros/s/AKfycbyjRv9Vz9fb_ETvnli2KiOaWVOLsMt3Du9GEfq9sDGra_XaOE0djfvRUfpyfG77FnzGjA/exec';
+  var url = APP_URL + (location.search || '');       // keeps ?role=md and ?key=... working
+  document.getElementById('direct').href = url;
+  // In-app browsers (WhatsApp, Instagram, Facebook, LinkedIn) often block sign-in inside frames: open directly there.
+  if (/FBAN|FBAV|Instagram|WhatsApp|Line\/|LinkedInApp|Snapchat/i.test(navigator.userAgent)) { location.replace(url); return; }
+  var f = document.getElementById('app'), w = document.getElementById('wait'), loaded = false;
+  f.addEventListener('load', function(){ loaded = true; setTimeout(function(){ w.classList.add('hide'); }, 600); });
+  setTimeout(function(){ if (!loaded) document.getElementById('slow').style.display = 'block'; }, 8000);
+  f.src = url;
+})();
+</script>
+</body>
+</html>
